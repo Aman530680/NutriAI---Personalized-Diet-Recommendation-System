@@ -1,0 +1,12 @@
+{
+  "name": "nutriai-root",
+  "version": "1.0.0",
+  "description": "Root package manager for NutriAI Personalized Diet Recommendation System",
+  "scripts": {
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm run dev"
+  }
+}

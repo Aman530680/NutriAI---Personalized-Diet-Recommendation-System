@@ -1,0 +1,20 @@
+{
+  "name": "diet-rec-e2e-tests",
+  "version": "1.0.0",
+  "description": "Selenium E2E tests for Diet Recommendation System frontend",
+  "main": "run_tests.js",
+  "scripts": {
+    "test": "mocha tests/*.test.js --timeout 60000 --exit",
+    "test:watch": "mocha tests/*.test.js --watch --timeout 60000 --exit",
+    "test:headed": "HEADLESS=false mocha tests/*.test.js --timeout 60000 --exit"
+  },
+  "devDependencies": {
+    "chai": "^5.3.3",
+    "chai-as-promised": "^7.1.2",
+    "mocha": "^10.8.2",
+    "selenium-webdriver": "^4.41.0"
+  },
+  "keywords": ["selenium", "e2e", "testing", "nextjs"],
+  "author": "",
+  "license": "MIT"
+}
